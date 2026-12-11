@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "Stop": [{"hooks": [{"type": "command",
+      "command": "python3 /path/to/session-lanes/tools/safe_boundary_hook.py", "timeout": 10}]}],
+    "SessionEnd": [{"hooks": [{"type": "command",
+      "command": "python3 /path/to/session-lanes/tools/safe_boundary_hook.py", "timeout": 10}]}],
+    "UserPromptSubmit": [{"hooks": [{"type": "command",
+      "command": "python3 /path/to/session-lanes/tools/control_words_hook.py", "timeout": 10}]}],
+    "PreToolUse": [{"hooks": [{"type": "command",
+      "command": "python3 /path/to/session-lanes/tools/control_words_hook.py", "timeout": 10}]}]
+  }
+}
